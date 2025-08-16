@@ -1,0 +1,649 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: hsl(0, 0%, 94%);
+    height: 3000px;
+}
+
+h1 {
+    font-family: DM Sans;
+    font-weight: 400;
+    color: hsl(0, 0%, 30%);
+}
+.navbar {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 25px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: #4A488D;
+    border-bottom: 1px solid;
+    border-color: hsl(242, 32%, 35%);
+    z-index: 10000;
+}
+
+.container {
+    min-height: 350px;
+    background-color: #4A488D;
+}
+
+.icon {
+    border-bottom: 1px solid;
+    padding-bottom: 2px;
+    color: white;
+    font-family: Montserrat;
+    font-weight: 300;
+}
+
+.nav a{
+    text-decoration: none;
+    color: white;
+    padding: 29px;
+    font-family: Montserrat;
+    font-weight: 400;
+}
+
+.nav a:hover {
+    color: hsl(174, 62%, 77%);
+}
+
+.welcome {
+    font-size: 3rem;
+    margin-top: 40px;
+    font-family: DM Sans;
+}
+
+.name {
+    color: hsl(175, 55%, 68%);
+    font-weight: bold;
+}
+
+.welcome-section {
+    display: flex;
+    justify-content: space-evenly;
+    margin: 1rem 9rem;
+    padding: 5rem 5rem;
+    padding-bottom: 3rem;
+    align-items: center;
+    font-size: 2rem;
+    color: white;
+}
+
+.button-align {
+    display: flex;
+    align-items: center;
+    margin-top: 30px;
+    gap: 10px;
+}
+
+#contact {
+    font-size: 20px;
+    margin: 0px 5px;
+    color: white;
+    background-color: hsl(242, 32%, 35%);
+    padding: 10px 20px;
+    border-width: 1px;
+    border-color: hsl(0, 0%, 90%);
+    border-radius: 7px;
+    font-family: Montserrat;
+    font-weight: 400;
+    cursor: pointer;
+    transition: background-color 0.4s, border-radius 0.5s, color 0.2s;
+}
+
+#contact:hover {
+    background-color: hsl(259, 54%, 85%);
+    color: black;
+    border-color: hsl(0, 0%, 90%);
+    border-radius: 0px;
+}
+
+#dark {
+    background-color: hsl(259, 54%, 85%);
+    border-radius: 50%;
+    object-fit: cover;
+    border: none;
+    cursor: pointer;
+}
+
+.skills {
+    overflow: hidden;              
+    white-space: nowrap;          
+    animation: typing 2s steps(40) infinite alternate;
+    font-size: 1rem;
+    color: white;
+    width: fit-content;
+    font-family: DM Sans;
+}
+
+@keyframes typing {
+  from { width: 0 }
+  to { width: 30ch } 
+}
+
+.greet {
+    line-height: 1.4;
+    font-family: DM Sans;
+    font-weight: 300;
+}
+
+.quote {
+    text-align: center;
+    font-family: DM Sans;
+    color: hsl(0, 0%, 33%);
+
+}
+
+.do {
+    padding: 5rem;
+    text-align: center;
+    font-family: DM Sans;
+    color: hsl(0, 0%, 33%);
+    font-weight: 200;
+    font-size: 45px;
+}
+
+.box1, .box2 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;  
+  align-items: center;      
+  text-align: center;
+  height: 350px;
+  width: 450px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 3px 6px 4px rgba(0, 0, 0, 0.1);
+  font-family: Montserrat;
+  color: hsl(0, 0%, 30%);
+}
+
+.boxcontainer {
+    display: flex;
+    justify-content: center; 
+    gap: 3rem; 
+}
+
+.picture {
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.guy {
+    animation: upDown 2s ease-in-out infinite;
+    image-rendering: pixelated; 
+}
+
+@keyframes upDown {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-30px); 
+    }
+}
+
+.about-me {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    gap: 10rem;
+    font-family: Montserrat;
+    scroll-margin-top: 300px;
+}
+
+.box3 {
+    background-color: white;
+    padding: 4rem;
+    border: solid 20px;
+    border-color: #4A488D;
+    font-size: 20px;
+    color: hsl(0, 0%, 30%);
+}
+
+.skills-header {
+    font-weight: 450;
+    font-family: Montserrat;
+    color: hsl(0, 0%, 30%);
+}
+
+.myskills {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px; 
+    font-family: DM Sans;
+    font-size: 2rem;
+    font-weight: 200;
+    padding: 5rem;
+    
+}
+
+.skills-left, .skills-right {
+    text-align: center;
+    flex: 1;
+}
+
+.divider {
+    width: 1px;                 
+    background-color: hsl(0, 0%, 30%);     
+    height: 12rem;               
+}
+
+
+
+
+
+
+
+
+
+
+
+.projects-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+    padding: 3rem;
+    scroll-margin-top: 320px;
+}
+
+.project-card {
+    width: 420px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    overflow: hidden;
+    font-family: Montserrat;
+    color: hsl(0, 0%, 30%);
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+}
+
+.project-image {
+    position: relative;
+    overflow: hidden;
+}
+
+.project-image img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.project-card:hover .project-image img {
+    transform: scale(1.05);
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(74, 72, 141, 0.8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.project-card:hover .overlay {
+    opacity: 1;
+}
+
+.view-btn {
+    background-color: hsl(174, 62%, 77%);
+    border: none;
+    padding: 12px 20px;
+    font-size: 1rem;
+    font-family: Montserrat;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+}
+
+.view-btn:hover {
+    background-color: hsl(175, 55%, 68%);
+}
+
+.project-card h2 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    padding: 1rem 1rem 0 1rem;
+}
+
+.project-card p {
+    font-size: 0.95rem;
+    padding: 0.5rem 1rem 1.5rem 1rem;
+    color: hsl(0, 0%, 40%);
+}
+
+
+
+
+
+/* Light mode (default) */
+body {
+    background-color: white;
+    color: black;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Dark mode */
+body.dark-mode {
+    background-color: hsl(249, 29%, 10%);
+    color: white;
+}
+body.dark-mode h1 {
+    color: hsl(0, 0%, 80%);
+}
+body.dark-mode .box1 h1{
+    color: hsl(0, 0%, 30%);
+}
+
+body.dark-mode .footer {
+    background-color: hsl(242, 32%, 35%);
+}
+
+body.dark-mode .box2 h1{
+    color: hsl(0, 0%, 30%);
+}
+
+/* Optional: make button look nice */
+#dark {
+    border: none;
+    cursor: pointer;
+}
+
+
+
+
+
+.footer {
+    background-color: #222;
+    color: white;
+    padding: 2.5rem 1rem;
+    text-align: center;
+    margin-top: 300px;
+}
+
+.footer h2 {
+    font-size: 4rem;
+    margin-bottom: 0.5rem;
+    font-family: Dm Sans;
+}
+
+.footer p {
+    font-size: 23px;
+    margin: 1rem;
+    font-family: Montserrat;
+}
+
+.footer a {
+    color: #6c63ff;
+    text-decoration: none;
+    margin: 0 0.5rem;
+    font-family: Montserrat;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+
+/* ========= RESPONSIVE BREAKPOINTS ========= */
+
+/* Large desktop - optional tweaks for very big screens */
+@media (max-width: 1440px) {
+    .welcome-section {
+        margin: 2rem 5rem;
+        padding: 4rem;
+    }
+    .footer {
+        margin-top: 100px;
+    }
+}
+
+/* Small desktop / large tablets in landscape */
+@media (max-width: 1200px) {
+    .welcome-section {
+        margin: 1rem 3rem;
+        padding: 3rem;
+    }
+    .box1, .box2 {
+        width: 400px;
+    }
+    .footer {
+        margin-top: 100px;
+    }
+}
+
+/* Tablet landscape */
+@media (max-width: 1024px) {
+    .welcome-section {
+        flex-direction: column;
+        margin: 1rem;
+        padding: 2rem;
+        text-align: center;
+    }
+    .boxcontainer {
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+    }
+    .about-me {
+        flex-direction: column;
+        gap: 3rem;
+        padding: 2rem;
+        text-align: center;
+    }
+    .myskills {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .divider {
+        display: none;
+    }
+    #contact {
+        margin: 0 auto;
+        margin-bottom: 15px;
+    }
+    #dark {
+        display: none;
+    }
+    .skills {
+        animation: none;
+        margin: 0 auto;
+    }
+
+    .footer {
+        margin-top: 100px;
+    }
+}   
+
+/* Tablet portrait */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    .nav a {
+        padding: 10px;
+        display: block;
+    }
+    .welcome {
+        font-size: 2rem;
+        padding-top: 150px;
+    }
+    .greet {
+        font-size: 1.2rem;
+    }
+    .box1, .box2, .project-card {
+        width: 100%;
+        max-width: 350px;
+    }
+    .picture, .guy {
+        width: 300px;
+        height: 300px;
+    }
+    .footer h2 {
+        font-size: 2rem;
+    }
+    .footer p {
+        font-size: 1rem;
+    }
+    #dark {
+        display: none;
+    }
+    #contact {
+        margin: 0 auto;
+        margin-bottom: 10px;
+        font-size: 16px;
+    }
+    .skills {
+        animation: none;
+        margin: 0 auto;
+    }
+    .footer {
+        margin-top: 100px;
+    }
+}
+
+/* Large mobile */
+@media (max-width: 600px) {
+    .welcome {
+        font-size: 2rem;
+        padding-top: 150px;
+    }
+    .box3 {
+        padding: 2rem;
+        font-size: 16px;
+    }
+    .do {
+        font-size: 2rem;
+        padding: 3rem 1rem;
+    }
+    .footer {
+        margin-top: 100px;
+    }
+    #dark {
+        display: none;
+    }
+    #contact {
+        margin: 0 auto;
+        margin-bottom: 10px;
+        font-size: 15px;
+    }
+    .skills {
+        animation: none;
+        margin: 0 auto;
+    }
+}
+
+/* Small mobile */
+@media (max-width: 480px) {
+    body {
+        font-size: 14px;
+    }
+    .welcome {
+        font-size: 2rem;
+        padding-top: 150px;
+    }
+    .do {
+        font-size: 1.8rem;
+        padding: 2rem 1rem;
+    }
+    .skills-header {
+        font-size: 1.2rem;
+    }
+    .picture, .guy {
+        width: 200px;
+        height: 200px;
+    }
+    #contact {
+        font-size: 10px;
+        margin: 0 auto;
+        margin-bottom: 10px;
+    }
+    #dark {
+        display: none;
+    }
+
+    .skills {
+        animation: none;
+        margin: 0 auto;
+    }
+
+    .footer {
+        margin-top: 100px;
+    }
+
+    .footer a {
+        font-size: 12.5px;
+    }
+    p {
+        font-size: 16px;
+    }
+}
+
+/* Extra small mobile */
+@media (max-width: 320px) {
+    .welcome {
+        font-size: 2rem;
+    }
+    .greet {
+        font-size: 2rem;
+    }
+    .box1, .box2, .project-card {
+        max-width: 250px;
+    }
+    p {
+        font-size: 15px;
+    }
+    #contact {
+        margin: 0 auto;
+        margin-bottom: 10px;
+    }
+    #dark {
+        display: none;
+    }
+    .navbar {
+        font-size: 15px;
+    }
+    .footer a {
+        font-size: 12px;
+    }
+    .footer {
+        margin-top: 100px;
+    }
+    .skills {
+        margin: 0 auto;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
